@@ -1,19 +1,33 @@
 {
   "name": "express-rest-routes",
   "version": "1.0.0",
-  "description": "",
+  "description": "Express REST API with grouped routes using Express Router",
   "main": "app.js",
   "type": "module",
   "scripts": {
-    "start": "nodemon app.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node app.js",
+    "dev": "nodemon app.js"
   },
-  "keywords": [],
+  "keywords": [
+    "express",
+    "router",
+    "rest-api"
+  ],
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "body-parser": "^1.20.0",
-    "express": "^4.17.3",
-    "nodemon": "^2.0.15"
-  }
+    "express": "^4.19.2",
+    "body-parser": "^1.20.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nvp09/nodejs-hh-router.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nvp09/nodejs-hh-router/issues"
+  },
+  "homepage": "https://github.com/nvp09/nodejs-hh-router#readme"
 }
